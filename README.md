@@ -1,5 +1,7 @@
 # CFD Analysis of Aerodynamic Design for Cars
 
+**[Interactive simulation](https://uchiha05134.github.io/Uchiha05134/projects/car-drag.html)**
+
 Coursework project for **Fluid Mechanics II (ME 322)**, GIK Institute of Engineering Sciences &
 Technology — Instructor: Mr. Faheem Ahmed. Group 8: Muhammad Ahmed Shakeel (2020269),
 Muhammad Taha Khan (2020363), Sheikh Abdul Basit (2020458).
